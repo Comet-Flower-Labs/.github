@@ -1,37 +1,19 @@
-# Welcome to Comet Flower Audio Labs 🌸⚡
+# Comet Flower Labs
 
-**Boutique Audio DSP• Embedded Firmware Innovations**
+Audio software and firmware for guitar players.
 
-🌐 **Official Site:** [cometflower.com](https://cometflower.com)
+## Projects
 
----
+| Project | What it does |
+|---|---|
+| [Mycelium USB Audio Bridge](https://github.com/Comet-Flower-Labs/mycelium-usb-audio) | Adds stereo USB audio output to the Zoom G1 Four and G1X Four, so the pedal can record straight into a computer. |
+| [Comet Flower Updater](https://github.com/Comet-Flower-Labs/comet-flower-updater) | Installs Comet Flower firmware and effects on the Zoom G1 Four and G1X Four over USB. |
 
-### About Us
-Comet Flower Audio Labs is an independent audio research and engineering collective. We specialize in pushing the boundaries of embedded digital signal processing (DSP), high-order non-linear circuit modeling, and unlocking new capabilities in legacy and modern music hardware.
+## Links
 
----
-
-### Featured Projects
-
-#### 🌉 [Mycelium USB Audio Bridge](https://github.com/Comet-Flower-Labs/mycelium-usb-audio)
-* **Target Hardware:** Zoom G1 Four / Zoom G1X Four
-* **Latest Release:** [v1.0.0-beta](https://github.com/Comet-Flower-Labs/mycelium-usb-audio/releases)
-* **Overview:** Unlocks real-time **44.1 kHz 16-bit stereo PCM USB audio streaming** directly from the pedal's digital output, turning budget multi-effects hardware into USB recording interface. Includes custom on-pedal settings menus and non-destructive firmware patching.
-
-#### 🎛️ Comet Flower High-Performance DSP Suite *(In Active Development)*
-* **Overview:** Studio-grade, circuit-exact DSP models hand-scheduled and software-pipelined for Texas Instruments C6000 VLIW DSPs:
-  * **CF Watt (DR103 2x):** 2-pass tube block amplifier simulation with Fane 4x12 impulse response.
-  * **CF RA-200:** Yamaha 3-rotor Leslie rotating speaker simulation utilizing Modified Nodal Analysis (MNA) and Lagrange fractional-delay interpolation.
-  * **CF 808X:** Continuous 128-trip software-pipelined TS808 overdrive.
-  * **CF RATX:** Branch-free diode lookup table distortion with stage-major pipelining.
-  * **CF Delay:** 3.0-second tape-glide delay engine.
+- Website: [cometflower.com](https://cometflower.com)
+- Help and bug reports: open an issue on the project's own page
 
 ---
 
-### Connect & Community
-* **Website & Releases:** [cometflower.com](https://cometflower.com)
-* **GitHub Releases:** [Download Latest Releases](https://github.com/Comet-Flower-Labs/mycelium-usb-audio/releases)
-* **Bug Reports & Inquiries:** Open an issue on our [Mycelium Tracker](https://github.com/Comet-Flower-Labs/mycelium-usb-audio/issues)
-
----
-*Zoom, G1 Four, and G1X Four are registered trademarks of Zoom Corporation. Comet Flower Audio Labs is an independent project and is unaffiliated with Zoom Corporation.*
+Zoom, G1 Four and G1X Four are trademarks of Zoom Corporation. Comet Flower Labs is independent and is not affiliated with Zoom Corporation.
